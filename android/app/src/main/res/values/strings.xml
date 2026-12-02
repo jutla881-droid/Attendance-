@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendance Assistant</string>
+    <string name="accessibility_service_label">Attendance Assistant Automation</string>
+    <string name="accessibility_service_description">Monitors your selected attendance app exclusively during scheduled check-in windows or manual test runs to enter saved credentials and tap your configured Check-In button. Automatically stops if the screen is locked, an OTP or biometric prompt appears, or no match is found within 15 seconds.</string>
+</resources>
